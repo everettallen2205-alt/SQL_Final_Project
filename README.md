@@ -1,6 +1,6 @@
 # SQL_Final_Project
 
-Project Goal: Placeholder
+Project Goal: Analyzing a company's financials.
 
 
 These tables relate to customer orders.
@@ -35,7 +35,7 @@ I would use this knowledge to figure out why some categories were doing better t
 ---
 When making my fourth query I wanted to look into which companies are buying the most from us. Here's what i found:
 
-AlphaByte, SwiftVantage, and ProGenius.
+AlphaByte, SwiftVantage, and ProGenius, were in the top three.
 
 This data could be used for figuring out our customer base.
 
@@ -58,6 +58,6 @@ The thing we are selling most by volume is bedsheets, which is made weirder by t
 
 We have fourteen people with a null department name.
 
-Two tables have a product ID, but the ids don't line up. (The tables are Products and PurchaseItems)
+Two tables have a product ID, but the ids don't line up. (The tables are Products and PurchaseItems.)
 
 
